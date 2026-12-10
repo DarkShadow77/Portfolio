@@ -472,7 +472,7 @@ export default function App() {
             <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Sept 2026 — Aug 2027 · Current</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>George Brown Polytechnic</div>
             <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Postgraduate Program, Applied A.I. Solutions Development</div>
-            <div style={{ "marginTop": "10px", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Machine learning, mathematical concepts for ML, data management and visualization, AI solution design.</div>
+            <div style={{ "marginTop": "10px", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Ontario College Graduate Certificate. Fall 2026 GPA 3.70. Courses: Machine Learning I &amp; II, Math for Machine Learning, Data Management &amp; Visualization, Big Data Tools, Ethics &amp; Law for Data Science, Design Thinking for AI Solutions.</div>
           </div>
           <div data-reveal="" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>

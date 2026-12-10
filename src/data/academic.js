@@ -16,7 +16,7 @@ export const profile = {
     "To join an AI or data team as a co-op developer, building machine learning solutions that hold up in production and handle people's data responsibly.",
   facts: [
     { icon: "ph-graduation-cap", label: "Program", value: "Applied A.I. Solutions Development, George Brown Polytechnic" },
-    { icon: "ph-calendar-blank", label: "Studies", value: "Sept 2026 – Aug 2027" },
+    { icon: "ph-calendar-blank", label: "Studies", value: "Sept 2026 – Aug 2027 · Fall 2026 GPA 3.70" },
     { icon: "ph-map-pin", label: "Location", value: "Toronto, ON" },
     { icon: "ph-briefcase", label: "Seeking", value: "AI / machine learning co-op" },
   ],
@@ -28,7 +28,7 @@ export const projects = [
   {
     slug: "churn",
     title: "Bank customer churn prediction",
-    course: "Math Concepts for ML · Term project",
+    course: "AASD 4001 Math for ML · Term project",
     date: "Sept – Oct 2026",
     team: "Five-person group project; my part: the Random Forest model",
     summary:
@@ -50,7 +50,7 @@ export const projects = [
   {
     slug: "broadband",
     title: "Broadband coverage KPI pipeline",
-    course: "Data visualization coursework · Group exercise",
+    course: "AASD 4019 Data Mgmt & Visualization · Group project",
     date: "Fall 2026",
     team: "Group project (Group 4)",
     summary:
@@ -72,7 +72,7 @@ export const projects = [
   {
     slug: "health",
     title: "Health-risk classification",
-    course: "Machine Learning I",
+    course: "AASD 4000 Machine Learning I",
     date: "Fall 2026",
     team: "Individual assignment",
     summary:
@@ -93,7 +93,7 @@ export const projects = [
   {
     slug: "scraper",
     title: "Review scraper to clean CSV",
-    course: "Machine Learning I",
+    course: "AASD 4000 Machine Learning I",
     date: "Fall 2026",
     team: "Individual assignment",
     summary:
@@ -134,7 +134,7 @@ export const credentials = {
     },
   ],
   transcripts: [
-    { title: "Unofficial transcript, Applied A.I. Solutions Development", issuer: "George Brown Polytechnic", file: null },
+    { title: "Unofficial transcript, Applied A.I. Solutions Development", issuer: "George Brown Polytechnic · Ontario College Graduate Certificate · Fall 2026 GPA 3.70", file: "docs/David_Adeshina_GBC_Unofficial_Transcript_Fall2026.pdf" },
   ],
   awards: [
     { title: "First Class Honours, BSc Information Technology", sub: "Middlesex University · Sept 2022", file: "docs/David_Adeshina_BSc_IT_Middlesex.pdf" },
