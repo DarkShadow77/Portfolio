@@ -202,7 +202,7 @@ export function CredentialsDocs() {
   return (
     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(min(100%,420px),1fr))", gap: "14px", marginTop: "14px" }}>
       <DocGroup title="Diplomas & degrees">
-        {diplomas.map((d) => <DocRow key={d.title} icon="ph-scroll" title={d.title} sub={`${d.issuer} · ${d.date}`} file={d.file} />)}
+        {diplomas.map((d) => <DocRow key={d.title} icon="ph-scroll" title={d.title} sub={`${d.issuer} · ${d.date}`} file={d.file} verify={d.verify} />)}
       </DocGroup>
       <DocGroup title="Certificates" delay={0.05}>
         {certificates.map((c) => <DocRow key={c.id} icon="ph-certificate" title={c.title} sub={`${c.issuer} · ${c.id}`} file={c.file} verify={c.verify} />)}
@@ -211,7 +211,7 @@ export function CredentialsDocs() {
         {transcripts.map((t) => <DocRow key={t.title} icon="ph-file-text" title={t.title} sub={t.issuer} file={t.file} />)}
       </DocGroup>
       {(awards.length > 0 || letters.length > 0) && (
-        <DocGroup title="Awards & recommendations" delay={0.15}>
+        <DocGroup title={letters.length ? "Awards & recommendations" : "Academic awards"} delay={0.15}>
           {awards.map((a) => <DocRow key={a.title} icon="ph-trophy" title={a.title} sub={a.sub} file={a.file} />)}
           {letters.map((l) => <DocRow key={l.title} icon="ph-envelope-open" title={l.title} sub={l.sub} file={l.file} />)}
         </DocGroup>

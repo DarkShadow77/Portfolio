@@ -113,17 +113,17 @@ export const projects = [
 
 export const credentials = {
   diplomas: [
-    { title: "Postgraduate Program, Cybersecurity", issuer: "The University of Texas at Austin", date: "Feb 2024", file: null },
-    { title: "Bachelor of Science, Information Technology (Top-Up)", issuer: "Middlesex University, London, UK", date: "Mar 2023", file: null },
+    { title: "Post Graduate Program in Cyber Security", issuer: "The University of Texas at Austin, McCombs School of Business", date: "Jan 2024", file: "docs/David_Adeshina_PG_Cybersecurity_UT_Austin.pdf", verify: "https://vrfy.digital/ezljxrxw" },
+    { title: "Bachelor of Science, Information Technology, First Class Honours", issuer: "Middlesex University, London, UK", date: "Sept 2022", file: "docs/David_Adeshina_BSc_IT_Middlesex.pdf" },
     { title: "Diploma, Computer Software Engineering", issuer: "Aptech Learning, Lagos, Nigeria", date: "2021", file: null },
   ],
   certificates: [
     {
-      title: "Flutter & Dart: The Complete Guide",
-      issuer: "Udemy",
+      title: "Flutter & Dart: The Complete Guide (42.5 hours)",
+      issuer: "Udemy · Aug 2022",
       id: "UC-668ce235-eb4f-4bcb-b508-bb78d06200c4",
-      verify: "https://www.udemy.com/certificate/UC-668ce235-eb4f-4bcb-b508-bb78d06200c4/",
-      file: null,
+      verify: "https://ude.my/UC-668ce235-eb4f-4bcb-b508-bb78d06200c4",
+      file: "docs/David_Adeshina_Udemy_Flutter_Dart.pdf",
     },
     {
       title: "Foundations of Cybersecurity",
@@ -136,6 +136,8 @@ export const credentials = {
   transcripts: [
     { title: "Unofficial transcript, Applied A.I. Solutions Development", issuer: "George Brown Polytechnic", file: null },
   ],
-  awards: [],
+  awards: [
+    { title: "First Class Honours, BSc Information Technology", sub: "Middlesex University · Sept 2022", file: "docs/David_Adeshina_BSc_IT_Middlesex.pdf" },
+  ],
   letters: [],
 };

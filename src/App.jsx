@@ -479,14 +479,14 @@ export default function App() {
             <i className="ph ph-shield-check" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
             <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2023 — 2024</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>The University of Texas at Austin</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Postgraduate Degree, Cybersecurity</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Post Graduate Program, Cyber Security</div>
           </div>
           <div data-reveal="" data-delay="0.07" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
             <i className="ph ph-graduation-cap" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
-            <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2022 — 2023</div>
+            <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2022</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>Middlesex University</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>BSc, Information Technology</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>BSc, Information Technology · First Class Honours</div>
           </div>
           <div data-reveal="" data-delay="0.14" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
