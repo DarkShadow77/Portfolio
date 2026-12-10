@@ -1,0 +1,141 @@
+// Content for the Applied AI portfolio sections: bio, academic work samples,
+// and the education & acknowledgements documents.
+//
+// To publish a document (diploma, transcript, letter, certificate scan),
+// drop the PDF into /public/docs/ and set its `file` to "docs/<name>.pdf".
+// Entries whose `file` is null show "Available on request" instead of a link.
+
+export const profile = {
+  // Optional headshot: put a square image in /public/media/ and set e.g. "media/david.webp".
+  photo: null,
+  bio: [
+    "I'm a software engineer based in Toronto and a postgraduate student in the Applied A.I. Solutions Development program at George Brown Polytechnic. For more than four years I have designed, built and shipped production mobile applications: eleven are live on the App Store and Google Play, and one has passed 50,000 installs.",
+    "At George Brown I'm bringing that engineering discipline to machine learning: preparing and validating real-world data with pandas, training and tuning models with scikit-learn, checking results with proper validation and confidence intervals, and explaining what the numbers mean to people who have to act on them. My postgraduate training in cybersecurity at The University of Texas at Austin shapes how I treat authentication, user data and privacy in everything I build.",
+  ],
+  goal:
+    "To join an AI or data team as a co-op developer, building machine learning solutions that hold up in production and handle people's data responsibly.",
+  facts: [
+    { icon: "ph-graduation-cap", label: "Program", value: "Applied A.I. Solutions Development, George Brown Polytechnic" },
+    { icon: "ph-calendar-blank", label: "Studies", value: "Sept 2026 – Aug 2027" },
+    { icon: "ph-map-pin", label: "Location", value: "Toronto, ON" },
+    { icon: "ph-briefcase", label: "Seeking", value: "AI / machine learning co-op" },
+  ],
+};
+
+// Academic work samples, strongest first. Every figure comes from a saved
+// notebook output or report in David's coursework folder.
+export const projects = [
+  {
+    slug: "churn",
+    title: "Bank customer churn prediction",
+    course: "Math Concepts for ML · Term project",
+    date: "Sept – Oct 2026",
+    team: "Five-person group project; my part: the Random Forest model",
+    summary:
+      "Predict which of 10,000 bank customers will leave, so a retention team can reach them first. Only 20% of customers churn, so accuracy alone hides how many leavers a model misses.",
+    did: [
+      "Stratified 80/20 split with scaling fit on training data only, then a 5-fold cross-validated baseline",
+      "Tuned a Random Forest with GridSearchCV over 108 combinations (540 fits), scored on F1, ROC-AUC and accuracy",
+      "Explained the model with Gini and permutation feature importance; Age was the strongest signal",
+      "Used 1,000 bootstrap resamples to show the improvement was real, not luck",
+    ],
+    metrics: [
+      { value: "46% → 63%", label: "Churn recall" },
+      { value: "0.86", label: "ROC-AUC" },
+      { value: "+66", label: "Churners caught (of 407)" },
+    ],
+    tags: ["Python", "scikit-learn", "Random Forest", "GridSearchCV", "pandas"],
+    repo: null,
+  },
+  {
+    slug: "broadband",
+    title: "Broadband coverage KPI pipeline",
+    course: "Data visualization coursework · Group exercise",
+    date: "Fall 2026",
+    team: "Group project (Group 4)",
+    summary:
+      "Turn 899,163 rows of national broadband coverage data into a yearly KPI table for an operational report and an executive scorecard.",
+    did: [
+      "Built a pandas pipeline that matches each speed-tier row to its area total and weights by dwellings before dividing",
+      "Tracked rural vs urban and First Nations reserve coverage gaps from 2016 to 2025",
+      "Logged data quality before and after cleaning (100% valid rows after cleaning)",
+      "Collected 51,136 rows of Ookla open speed-test data for the Greater Toronto Area as a second source",
+    ],
+    metrics: [
+      { value: "899K", label: "Rows processed" },
+      { value: "84.6% → 97.3%", label: "50/10 Mbps coverage, 2016–2025" },
+      { value: "57 → 13 pts", label: "Rural–urban gap" },
+    ],
+    tags: ["Python", "pandas", "KPI design", "Data quality", "Open data"],
+    repo: null,
+  },
+  {
+    slug: "health",
+    title: "Health-risk classification",
+    course: "Machine Learning I",
+    date: "Fall 2026",
+    team: "Individual assignment",
+    summary:
+      "Classify self-reported good vs poor health from 100,000 CDC Behavioral Risk Factor Surveillance System survey records with 313 features.",
+    did: [
+      "Imputed missing values with statistics fit on the training split only, then a 70/30 stratified split",
+      "Tuned a Random Forest with RandomizedSearchCV across six hyperparameters and compared it with a decision tree",
+      "Found the model caught only 28% of poor-health cases and recommended threshold changes or class balancing",
+    ],
+    metrics: [
+      { value: "0.87", label: "Test ROC-AUC" },
+      { value: "< 0.01", label: "Train–test gap" },
+      { value: "100K", label: "Survey records" },
+    ],
+    tags: ["scikit-learn", "RandomizedSearchCV", "Imbalanced data", "Model evaluation"],
+    repo: null,
+  },
+  {
+    slug: "scraper",
+    title: "Review scraper to clean CSV",
+    course: "Machine Learning I",
+    date: "Fall 2026",
+    team: "Individual assignment",
+    summary:
+      "A command-line Python tool that collects restaurant reviews for analysis: give it a Yelp URL and it pages through the reviews and writes a clean dataset.",
+    did: [
+      "Built with requests and BeautifulSoup, with cloudscraper and Selenium fallbacks for pages that block simple requests",
+      "Exports restaurant, reviewer, rating and review text to CSV, ready for text analysis",
+    ],
+    metrics: [
+      { value: "100", label: "Reviews collected (10 pages)" },
+      { value: "CLI", label: "Reusable tool" },
+    ],
+    tags: ["Python", "BeautifulSoup", "Selenium", "Data collection"],
+    repo: null,
+  },
+];
+
+export const credentials = {
+  diplomas: [
+    { title: "Postgraduate Program, Cybersecurity", issuer: "The University of Texas at Austin", date: "Feb 2024", file: null },
+    { title: "Bachelor of Science, Information Technology (Top-Up)", issuer: "Middlesex University, London, UK", date: "Mar 2023", file: null },
+    { title: "Diploma, Computer Software Engineering", issuer: "Aptech Learning, Lagos, Nigeria", date: "2021", file: null },
+  ],
+  certificates: [
+    {
+      title: "Flutter & Dart: The Complete Guide",
+      issuer: "Udemy",
+      id: "UC-668ce235-eb4f-4bcb-b508-bb78d06200c4",
+      verify: "https://www.udemy.com/certificate/UC-668ce235-eb4f-4bcb-b508-bb78d06200c4/",
+      file: null,
+    },
+    {
+      title: "Foundations of Cybersecurity",
+      issuer: "Coursera",
+      id: "3QBCP5W3J2JG",
+      verify: "https://www.coursera.org/account/accomplishments/verify/3QBCP5W3J2JG",
+      file: null,
+    },
+  ],
+  transcripts: [
+    { title: "Unofficial transcript, Applied A.I. Solutions Development", issuer: "George Brown Polytechnic", file: null },
+  ],
+  awards: [],
+  letters: [],
+};
