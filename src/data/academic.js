@@ -115,7 +115,7 @@ export const credentials = {
   diplomas: [
     { title: "Post Graduate Program in Cyber Security", issuer: "The University of Texas at Austin, McCombs School of Business", date: "Jan 2024", file: "docs/David_Adeshina_PG_Cybersecurity_UT_Austin.pdf", verify: "https://vrfy.digital/ezljxrxw" },
     { title: "Bachelor of Science, Information Technology, First Class Honours", issuer: "Middlesex University, London, UK", date: "Sept 2022", file: "docs/David_Adeshina_BSc_IT_Middlesex.pdf" },
-    { title: "Diploma, Computer Software Engineering", issuer: "Aptech Learning, Lagos, Nigeria", date: "2021", file: null },
+    { title: "Advanced Diploma in Software Engineering, with Distinction", issuer: "Aptech Computer Education, Lagos, Nigeria", date: "June 2021", file: "docs/David_Adeshina_Aptech_Advanced_Diploma.pdf" },
   ],
   certificates: [
     {
@@ -138,6 +138,7 @@ export const credentials = {
   ],
   awards: [
     { title: "First Class Honours, BSc Information Technology", sub: "Middlesex University · Sept 2022", file: "docs/David_Adeshina_BSc_IT_Middlesex.pdf" },
+    { title: "Distinction, Advanced Diploma in Software Engineering", sub: "Aptech Computer Education · June 2021", file: "docs/David_Adeshina_Aptech_Advanced_Diploma.pdf" },
   ],
   letters: [],
 };

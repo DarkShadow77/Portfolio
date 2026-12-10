@@ -493,7 +493,7 @@ export default function App() {
             <i className="ph ph-code" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
             <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2019 — 2021</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>Aptech Learning</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Diploma, Computer Software Engineering</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Advanced Diploma, Software Engineering · Distinction</div>
           </div>
         </div>
       
