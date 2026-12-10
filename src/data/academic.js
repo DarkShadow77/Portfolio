@@ -127,10 +127,10 @@ export const credentials = {
     },
     {
       title: "Foundations of Cybersecurity",
-      issuer: "Coursera",
+      issuer: "Google, via Coursera · Nov 2023",
       id: "3QBCP5W3J2JG",
-      verify: "https://www.coursera.org/account/accomplishments/verify/3QBCP5W3J2JG",
-      file: null,
+      verify: "https://coursera.org/verify/3QBCP5W3J2JG",
+      file: "docs/David_Adeshina_Coursera_Foundations_of_Cybersecurity.pdf",
     },
   ],
   transcripts: [
