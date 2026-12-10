@@ -4,6 +4,7 @@ import { apps } from "./data/apps";
 import AppCard from "./components/AppCard";
 import AppDialog from "./components/AppDialog";
 import ResumeMenu from "./components/ResumeMenu";
+import { AboutSection, ResumeSection, ProjectsSection, CredentialsDocs } from "./components/PortfolioSections";
 
 export default function App() {
   const [heroMode, setHeroMode] = useState("lattice");
@@ -49,10 +50,12 @@ export default function App() {
             <span style={{ "fontFamily": "var(--font-heading)", "fontSize": "13px", "letterSpacing": ".14em", "textTransform": "uppercase" }}>David Adeshina</span>
           </a>
           <nav data-navwrap="" style={{ "display": "flex", "alignItems": "center", "gap": "26px" }}>
-            <a data-navlink="" href="#approach" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Approach</a>
-            <a data-navlink="" href="#stack" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Stack</a>
+            <a data-navlink="" href="#about" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>About</a>
+            <a data-navlink="" href="#resume" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Skills</a>
+            <a data-navlink="" href="#projects" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Projects</a>
             <a data-navlink="" href="#experience" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Experience</a>
-            <a data-navlink="" href="#work" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Work</a>
+            <a data-navlink="" href="#work" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Apps</a>
+            <a data-navlink="" href="#education" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Education</a>
             <a data-navlink="" href="#contact" style={{ "fontSize": "12.5px", "letterSpacing": ".09em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "transition": "color .25s ease" }}>Contact</a>
             <ResumeMenu style={{ marginLeft: "4px" }} />
           </nav>
@@ -74,10 +77,11 @@ export default function App() {
           style={{ position: "absolute", left: 0, right: 0, top: "62px", display: "none", flexDirection: "column", padding: "8px 20px 18px", background: "color-mix(in srgb, var(--color-bg) 96%, transparent)", backdropFilter: "blur(18px)", borderBottom: "1px solid var(--color-divider)", opacity: menuOpen ? 1 : 0, transform: menuOpen ? "translateY(0)" : "translateY(-10px)", pointerEvents: menuOpen ? "auto" : "none", transition: "opacity .32s ease, transform .38s cubic-bezier(.16,.84,.28,1)" }}
           data-open={menuOpen ? "true" : "false"}
         >
-          <a href="#approach" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Approach</a>
-          <a href="#stack" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Stack</a>
+          <a href="#about" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>About</a>
+          <a href="#resume" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Skills</a>
+          <a href="#projects" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Projects</a>
           <a href="#experience" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Experience</a>
-          <a href="#work" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Work</a>
+          <a href="#work" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Apps</a>
           <a href="#education" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)", borderBottom: "1px solid var(--color-divider)" }}>Education</a>
           <a href="#contact" onClick={() => setMenuOpen(false)} style={{ display: "flex", alignItems: "center", minHeight: "48px", fontSize: "15px", letterSpacing: ".02em", textDecoration: "none", color: "var(--color-neutral-300)" }}>Contact</a>
           <ResumeMenu block align="left" onSelect={() => setMenuOpen(false)} style={{ marginTop: "14px", justifyContent: "center", minHeight: "48px", fontSize: "15px" }} />
@@ -92,26 +96,27 @@ export default function App() {
         <div data-pad="" style={{ "position": "relative", "width": "100%", "maxWidth": "1180px", "margin": "0 auto", "padding": "120px 32px 90px" }}>
           <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "10px", "marginBottom": "26px" }}>
             <span style={{ "width": "6px", "height": "6px", "borderRadius": "50%", "background": "var(--color-accent)", "boxShadow": "0 0 12px var(--color-accent)", "animation": "noct-breathe 2.6s ease-in-out infinite" }}></span>
-            <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-neutral-500)" }}>Open to senior mobile roles</span>
+            <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-neutral-500)" }}>Applied A.I. student · open to AI co-op roles</span>
           </div>
       
           <h1 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(46px,7.4vw,104px)", "lineHeight": "0.94", "letterSpacing": "-0.035em", "margin": "0 0 26px", "maxWidth": "14ch" }}>David<br />Adeshina</h1>
       
-          <p data-reveal="" data-delay="0.14" style={{ "fontSize": "clamp(17px,1.7vw,22px)", "lineHeight": "1.5", "maxWidth": "52ch", "margin": "0 0 14px", "color": "var(--color-neutral-300)", "textWrap": "pretty" }}>Flutter engineer with <span style={{ "color": "var(--color-text)" }}>4+ years shipping production apps</span> to the App&nbsp;Store and Play&nbsp;Store — fintech, social, and real-time betting.</p>
+          <p data-reveal="" data-delay="0.14" style={{ "fontSize": "clamp(17px,1.7vw,22px)", "lineHeight": "1.5", "maxWidth": "52ch", "margin": "0 0 14px", "color": "var(--color-neutral-300)", "textWrap": "pretty" }}>Software engineer and Applied A.I. student at George&nbsp;Brown Polytechnic, with <span style={{ "color": "var(--color-text)" }}>4+ years shipping production apps</span> to the App&nbsp;Store and Play&nbsp;Store.</p>
       
-          <p data-reveal="" data-delay="0.2" style={{ "fontSize": "15.5px", "lineHeight": "1.65", "maxWidth": "50ch", "margin": "0 0 38px", "color": "var(--color-neutral-500)", "textWrap": "pretty" }}>Clean Architecture and BLoC at scale, native bridging when the platform demands it, and a postgraduate background in cybersecurity behind every auth flow I write.</p>
+          <p data-reveal="" data-delay="0.2" style={{ "fontSize": "15.5px", "lineHeight": "1.65", "maxWidth": "50ch", "margin": "0 0 38px", "color": "var(--color-neutral-500)", "textWrap": "pretty" }}>Now training and evaluating machine learning models in Python, with the same production discipline and a postgraduate background in cybersecurity behind how I handle data.</p>
       
           <div data-reveal="" data-delay="0.26" style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "center", "gap": "12px", "marginBottom": "46px" }}>
-            <a className="btn btn-primary" data-magnet="" href="#work" style={{ "padding": "10px 20px", "fontSize": "14.5px" }}>See the work<i className="ph ph-arrow-down" style={{ "fontSize": "15px" }}></i></a>
+            <a className="btn btn-primary" data-magnet="" href="#projects" style={{ "padding": "10px 20px", "fontSize": "14.5px" }}>See the work<i className="ph ph-arrow-down" style={{ "fontSize": "15px" }}></i></a>
             <a className="btn btn-secondary" data-magnet="" href="#contact" style={{ "padding": "10px 20px", "fontSize": "14.5px" }}>Get in touch</a>
           </div>
       
           <div data-reveal="" data-delay="0.32" style={{ "display": "flex", "flexWrap": "wrap", "gap": "8px" }}>
+            <span className="tag tag-outline">Python</span>
+            <span className="tag tag-outline">scikit-learn</span>
+            <span className="tag tag-outline">pandas</span>
+            <span className="tag tag-outline">SQL</span>
             <span className="tag tag-outline">Flutter</span>
-            <span className="tag tag-outline">Dart</span>
-            <span className="tag tag-outline">BLoC / Riverpod</span>
             <span className="tag tag-outline">Clean Architecture</span>
-            <span className="tag tag-outline">iOS + Android</span>
           </div>
         </div>
       
@@ -148,8 +153,8 @@ export default function App() {
             <div style={{ "marginTop": "8px", "fontSize": "12.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "color-mix(in srgb, var(--color-neutral-100) 62%, transparent)" }}>Apps published to the stores</div>
           </div>
           <div data-reveal="" data-delay="0.14">
-            <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "clamp(38px,4.6vw,58px)", "lineHeight": "1", "letterSpacing": "-0.04em", "color": "var(--color-neutral-100)" }}>2</div>
-            <div style={{ "marginTop": "8px", "fontSize": "12.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "color-mix(in srgb, var(--color-neutral-100) 62%, transparent)" }}>Platforms from one codebase</div>
+            <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "clamp(38px,4.6vw,58px)", "lineHeight": "1", "letterSpacing": "-0.04em", "color": "var(--color-neutral-100)" }}>AI</div>
+            <div style={{ "marginTop": "8px", "fontSize": "12.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "color-mix(in srgb, var(--color-neutral-100) 62%, transparent)" }}>Postgrad, George Brown Polytechnic</div>
           </div>
           <div data-reveal="" data-delay="0.21">
             <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "clamp(38px,4.6vw,58px)", "lineHeight": "1", "letterSpacing": "-0.04em", "color": "var(--color-neutral-100)" }}>PG</div>
@@ -158,7 +163,117 @@ export default function App() {
         </div>
       </section>
       
-      <section data-pad="" id="approach" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "120px 32px", "scrollMarginTop": "70px" }}>
+      <AboutSection />
+      <ResumeSection />
+      <ProjectsSection />
+
+      <section data-pad="" id="experience" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
+        <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
+          <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
+          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Experience</span>
+        </div>
+        <h2 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "18ch", "margin": "0 0 56px", "textWrap": "pretty" }}>Where the work happened.</h2>
+      
+        <div style={{ "position": "relative", "paddingLeft": "34px" }}>
+          <span style={{ "position": "absolute", "left": "5px", "top": "6px", "bottom": "6px", "width": "1px", "background": "linear-gradient(to bottom, transparent, var(--color-neutral-800) 8%, var(--color-neutral-800) 92%, transparent)" }}></span>
+      
+          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
+            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-accent)", "boxShadow": "0 0 0 4px var(--color-bg), 0 0 14px color-mix(in srgb, var(--color-accent) 60%, transparent)" }}></span>
+            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
+              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· TekMadeEazy</span></h3>
+              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-accent-300)", "whiteSpace": "nowrap" }}>Oct 2025 — Present</span>
+            </div>
+            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Architect cross-platform Flutter applications on Clean Architecture and modular, feature-based design.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Lead implementation of scalable BLoC architecture across complex, high-traffic user flows.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Optimise performance through rebuild reduction, memory profiling, lazy loading and rendering work.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Partner with designers and backend engineers to turn design systems into production experiences.</li>
+            </ul>
+          </article>
+      
+          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
+            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
+            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
+              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Lead Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· Tek Haven Solution</span></h3>
+              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>May 2024 — Dec 2025</span>
+            </div>
+            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built enterprise mobile applications with scalable API layers and reusable business logic.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Integrated Unity modules into Flutter for advanced interactive features.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Managed Android and iOS release cycles, coordinating QA and store deployment.</li>
+            </ul>
+          </article>
+      
+          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
+            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
+            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
+              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· SMARTROB Technologies</span></h3>
+              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>Jul 2025 — Dec 2025</span>
+            </div>
+            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Set technical direction for feature work on Clean Architecture foundations.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Implemented secure authentication and role-based authorisation across the app.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built background processing, push notification and deep-linking capabilities.</li>
+            </ul>
+          </article>
+      
+          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "8px" }}>
+            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
+            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
+              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer, Contract <span style={{ "color": "var(--color-neutral-500)" }}>· BuzinessHours</span></h3>
+              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>Jun 2024 — Feb 2026</span>
+            </div>
+            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Owned production Flutter features end-to-end for Android and iOS.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built real-time messaging on Socket.io with Firebase Cloud Messaging and deep linking.</li>
+              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Delivered multiple releases to Google Play and the Apple App Store.</li>
+            </ul>
+          </article>
+        </div>
+      
+        <div data-reveal="" style={{ "marginTop": "52px", "paddingTop": "34px", "borderTop": "1px solid var(--color-divider)" }}>
+          <div style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-neutral-600)", "marginBottom": "20px" }}>Earlier</div>
+          <div style={{ "display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(100%,250px),1fr))", "gap": "14px" }}>
+            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
+              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
+              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Software Engineer Trainee</div>
+              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>SAIL Innovation Lab · Nov 2023 — Apr 2024</div>
+              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>React.js, TypeScript and third-party API integration inside Agile teams.</p>
+            </div>
+            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
+              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
+              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Flutter Developer</div>
+              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>BerryStamp · Oct 2023 — May 2024</div>
+              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Design and development alongside the engineering team; led the team in the manager's absence.</p>
+            </div>
+            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
+              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
+              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Flutter Developer</div>
+              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>Eonace · Feb 2023 — Aug 2023</div>
+              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Cross-platform UI, push notifications, data sync and RESTful APIs through to store release.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <section data-pad="" id="work" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
+        <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
+          <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
+          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Published work</span>
+        </div>
+        <div data-reveal="" data-delay="0.06" style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "flex-end", "justifyContent": "space-between", "gap": "20px", "marginBottom": "48px" }}>
+          <h2 style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "16ch", "margin": "0", "textWrap": "pretty" }}>Eleven apps, live.</h2>
+          <p style={{ "margin": "0", "maxWidth": "40ch", "fontSize": "15px", "lineHeight": "1.65", "color": "var(--color-neutral-500)" }}>On the App Store and Google Play — remittance, crypto, commerce, learning and real-time sports.</p>
+        </div><div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "18px" }}>
+            {apps.map((app, i) => (
+              <AppCard key={app.slug} app={app} delay={i * 0.05} onOpen={() => setActive(app)} />
+            ))}
+          </div>
+      
+        
+      </section>
+      
+      <section data-pad="" id="approach" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
         <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
           <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
           <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Approach</span>
@@ -343,159 +458,46 @@ export default function App() {
         </div>
       </section>
       
-      <section data-pad="" id="experience" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
-        <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
-          <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
-          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Experience</span>
-        </div>
-        <h2 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "18ch", "margin": "0 0 56px", "textWrap": "pretty" }}>Where the work happened.</h2>
-      
-        <div style={{ "position": "relative", "paddingLeft": "34px" }}>
-          <span style={{ "position": "absolute", "left": "5px", "top": "6px", "bottom": "6px", "width": "1px", "background": "linear-gradient(to bottom, transparent, var(--color-neutral-800) 8%, var(--color-neutral-800) 92%, transparent)" }}></span>
-      
-          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
-            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-accent)", "boxShadow": "0 0 0 4px var(--color-bg), 0 0 14px color-mix(in srgb, var(--color-accent) 60%, transparent)" }}></span>
-            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
-              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· TechMadeEazy</span></h3>
-              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-accent-300)", "whiteSpace": "nowrap" }}>Oct 2025 — Present</span>
-            </div>
-            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Architect cross-platform Flutter applications on Clean Architecture and modular, feature-based design.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Lead implementation of scalable BLoC architecture across complex, high-traffic user flows.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Optimise performance through rebuild reduction, memory profiling, lazy loading and rendering work.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Partner with designers and backend engineers to turn design systems into production experiences.</li>
-            </ul>
-          </article>
-      
-          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
-            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
-            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
-              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Lead Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· Tek Haven Solution</span></h3>
-              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>May 2024 — Dec 2025</span>
-            </div>
-            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built enterprise mobile applications with scalable API layers and reusable business logic.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Integrated Unity modules into Flutter for advanced interactive features.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Managed Android and iOS release cycles, coordinating QA and store deployment.</li>
-            </ul>
-          </article>
-      
-          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "44px" }}>
-            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
-            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
-              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer <span style={{ "color": "var(--color-neutral-500)" }}>· SMARTROB Technologies</span></h3>
-              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>Jul 2025 — Dec 2025</span>
-            </div>
-            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Set technical direction for feature work on Clean Architecture foundations.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Implemented secure authentication and role-based authorisation across the app.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built background processing, push notification and deep-linking capabilities.</li>
-            </ul>
-          </article>
-      
-          <article data-reveal="" style={{ "position": "relative", "paddingBottom": "8px" }}>
-            <span style={{ "position": "absolute", "left": "-34px", "top": "7px", "width": "11px", "height": "11px", "borderRadius": "50%", "background": "var(--color-bg)", "border": "1px solid var(--color-neutral-700)", "boxShadow": "0 0 0 4px var(--color-bg)" }}></span>
-            <div style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "baseline", "justifyContent": "space-between", "gap": "12px" }}>
-              <h3 style={{ "margin": "0", "fontSize": "22px", "letterSpacing": "-0.02em" }}>Flutter Developer, Contract <span style={{ "color": "var(--color-neutral-500)" }}>· BuzinessHours</span></h3>
-              <span style={{ "fontSize": "12px", "letterSpacing": ".08em", "textTransform": "uppercase", "color": "var(--color-neutral-500)", "whiteSpace": "nowrap" }}>Jun 2024 — Feb 2026</span>
-            </div>
-            <ul style={{ "margin": "14px 0 0", "padding": "0", "listStyle": "none", "display": "flex", "flexDirection": "column", "gap": "9px", "maxWidth": "74ch" }}>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Owned production Flutter features end-to-end for Android and iOS.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Built real-time messaging on Socket.io with Firebase Cloud Messaging and deep linking.</li>
-              <li style={{ "position": "relative", "paddingLeft": "18px", "fontSize": "14.5px", "lineHeight": "1.62", "color": "var(--color-neutral-400)" }}><span style={{ "position": "absolute", "left": "0", "top": "9px", "width": "5px", "height": "1px", "background": "var(--color-accent)" }}></span>Delivered multiple releases to Google Play and the Apple App Store.</li>
-            </ul>
-          </article>
-        </div>
-      
-        <div data-reveal="" style={{ "marginTop": "52px", "paddingTop": "34px", "borderTop": "1px solid var(--color-divider)" }}>
-          <div style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-neutral-600)", "marginBottom": "20px" }}>Earlier</div>
-          <div style={{ "display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(100%,250px),1fr))", "gap": "14px" }}>
-            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
-              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
-              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Software Engineer Trainee</div>
-              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>SAIL Innovation Lab · Nov 2023 — Apr 2024</div>
-              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>React.js, TypeScript and third-party API integration inside Agile teams.</p>
-            </div>
-            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
-              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
-              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Flutter Developer</div>
-              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>BerryStamp · Oct 2023 — May 2024</div>
-              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Design and development alongside the engineering team; led the team in the manager's absence.</p>
-            </div>
-            <div data-tilt="4" style={{ "position": "relative", "padding": "18px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
-              <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
-              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Flutter Developer</div>
-              <div style={{ "fontSize": "13px", "color": "var(--color-neutral-500)", "marginTop": "2px" }}>Eonace · Feb 2023 — Aug 2023</div>
-              <p style={{ "margin": "10px 0 0", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Cross-platform UI, push notifications, data sync and RESTful APIs through to store release.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-      <section data-pad="" id="work" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
-        <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
-          <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
-          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Published work</span>
-        </div>
-        <div data-reveal="" data-delay="0.06" style={{ "display": "flex", "flexWrap": "wrap", "alignItems": "flex-end", "justifyContent": "space-between", "gap": "20px", "marginBottom": "48px" }}>
-          <h2 style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "16ch", "margin": "0", "textWrap": "pretty" }}>Eleven apps, live.</h2>
-          <p style={{ "margin": "0", "maxWidth": "40ch", "fontSize": "15px", "lineHeight": "1.65", "color": "var(--color-neutral-500)" }}>On the App Store and Google Play — remittance, crypto, commerce, learning and real-time sports.</p>
-        </div><div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 300px), 1fr))", gap: "18px" }}>
-            {apps.map((app, i) => (
-              <AppCard key={app.slug} app={app} delay={i * 0.05} onOpen={() => setActive(app)} />
-            ))}
-          </div>
-      
-        
-      </section>
-      
       <section data-pad="" id="education" style={{ "position": "relative", "maxWidth": "1180px", "margin": "0 auto", "padding": "0 32px 120px", "scrollMarginTop": "70px" }}>
         <div data-reveal="" style={{ "display": "flex", "alignItems": "center", "gap": "12px", "marginBottom": "18px" }}>
           <span style={{ "width": "28px", "height": "2px", "background": "var(--color-accent)" }}></span>
-          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Education &amp; certifications</span>
+          <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Education &amp; acknowledgements</span>
         </div>
-        <h2 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "18ch", "margin": "0 0 48px", "textWrap": "pretty" }}>Formally trained, twice over.</h2>
+        <h2 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(30px,3.7vw,48px)", "letterSpacing": "-0.03em", "maxWidth": "18ch", "margin": "0 0 48px", "textWrap": "pretty" }}>Formally trained, four times over.</h2>
       
         <div style={{ "display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(100%,250px),1fr))", "gap": "14px", "marginBottom": "14px" }}>
+          <div data-reveal="" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden", "outline": "1px solid color-mix(in srgb, var(--color-accent) 40%, transparent)" }}>
+            <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
+            <i className="ph ph-brain" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
+            <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Sept 2026 — Aug 2027 · Current</div>
+            <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>George Brown Polytechnic</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Postgraduate Program, Applied A.I. Solutions Development</div>
+            <div style={{ "marginTop": "10px", "fontSize": "13px", "lineHeight": "1.6", "color": "var(--color-neutral-500)" }}>Ontario College Graduate Certificate. Fall 2026 GPA 3.70. Courses: Machine Learning I &amp; II, Math for Machine Learning, Data Management &amp; Visualization, Big Data Tools, Ethics &amp; Law for Data Science, Design Thinking for AI Solutions.</div>
+          </div>
           <div data-reveal="" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
             <i className="ph ph-shield-check" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
             <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2023 — 2024</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>The University of Texas at Austin</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Postgraduate Degree, Cybersecurity</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Post Graduate Program, Cyber Security</div>
           </div>
           <div data-reveal="" data-delay="0.07" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
             <i className="ph ph-graduation-cap" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
-            <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2022 — 2023</div>
+            <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2022</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>Middlesex University</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>BSc, Information Technology</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>BSc, Information Technology · First Class Honours</div>
           </div>
           <div data-reveal="" data-delay="0.14" data-tilt="5" style={{ "position": "relative", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "overflow": "hidden" }}>
             <span data-glow="" style={{ "position": "absolute", "inset": "0", "opacity": "0", "transition": "opacity .3s ease", "pointerEvents": "none" }}></span>
             <i className="ph ph-code" style={{ "fontSize": "20px", "color": "var(--color-accent)" }}></i>
             <div style={{ "marginTop": "14px", "fontSize": "11.5px", "letterSpacing": ".1em", "textTransform": "uppercase", "color": "var(--color-neutral-600)" }}>2019 — 2021</div>
             <div style={{ "marginTop": "6px", "fontFamily": "var(--font-heading)", "fontSize": "18px", "letterSpacing": "-0.015em" }}>Aptech Learning</div>
-            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Diploma, Computer Software Engineering</div>
+            <div style={{ "marginTop": "4px", "fontSize": "14px", "color": "var(--color-neutral-500)" }}>Advanced Diploma, Software Engineering · Distinction</div>
           </div>
         </div>
       
-        <div style={{ "display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(100%,280px),1fr))", "gap": "14px" }}>
-          <div data-reveal="" style={{ "display": "flex", "gap": "14px", "alignItems": "flex-start", "padding": "18px 20px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)" }}>
-            <i className="ph ph-certificate" style={{ "fontSize": "19px", "color": "var(--color-accent)", "marginTop": "2px" }}></i>
-            <div>
-              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Flutter &amp; Dart — The Complete Guide</div>
-              <div style={{ "fontSize": "12.5px", "color": "var(--color-neutral-600)", "marginTop": "3px", "fontFamily": "ui-monospace,SFMono-Regular,Menlo,monospace" }}>Udemy · UC-668ce235-eb4f-4bcb-b508-bb78d06200c4</div>
-            </div>
-          </div>
-          <div data-reveal="" data-delay="0.07" style={{ "display": "flex", "gap": "14px", "alignItems": "flex-start", "padding": "18px 20px", "borderRadius": "var(--radius-md)", "boxShadow": "var(--shadow-sm)" }}>
-            <i className="ph ph-certificate" style={{ "fontSize": "19px", "color": "var(--color-accent)", "marginTop": "2px" }}></i>
-            <div>
-              <div style={{ "fontFamily": "var(--font-heading)", "fontSize": "15px" }}>Foundations of Cybersecurity</div>
-              <div style={{ "fontSize": "12.5px", "color": "var(--color-neutral-600)", "marginTop": "3px", "fontFamily": "ui-monospace,SFMono-Regular,Menlo,monospace" }}>Coursera · 3QBCP5W3J2JG</div>
-            </div>
-          </div>
-        </div>
+        <CredentialsDocs />
       </section>
       
       <section id="contact" style={{ "position": "relative", "overflow": "hidden", "scrollMarginTop": "70px" }}>
@@ -507,7 +509,7 @@ export default function App() {
             <span style={{ "fontSize": "11.5px", "letterSpacing": ".16em", "textTransform": "uppercase", "color": "var(--color-accent-300)" }}>Contact</span>
           </div>
           <h2 data-reveal="" data-delay="0.06" style={{ "fontSize": "clamp(34px,5vw,64px)", "letterSpacing": "-0.035em", "maxWidth": "16ch", "margin": "0 0 20px", "textWrap": "pretty" }}>Have something that needs shipping?</h2>
-          <p data-reveal="" data-delay="0.1" style={{ "maxWidth": "48ch", "fontSize": "16px", "lineHeight": "1.65", "color": "var(--color-neutral-500)", "margin": "0 0 44px" }}>Open to senior Flutter roles, mobile leadership, and contract work. Fastest by email.</p>
+          <p data-reveal="" data-delay="0.1" style={{ "maxWidth": "48ch", "fontSize": "16px", "lineHeight": "1.65", "color": "var(--color-neutral-500)", "margin": "0 0 44px" }}>Open to AI and machine learning co-op roles, and to Flutter and mobile engineering work. Fastest by email.</p>
       
           <div style={{ "display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(100%,230px),1fr))", "gap": "14px", "maxWidth": "960px" }}>
             <a data-reveal="" data-tilt="6" data-magnet="" href="mailto:dadeshina4@gmail.com" style={{ "position": "relative", "display": "block", "padding": "22px", "borderRadius": "var(--radius-md)", "background": "var(--color-surface)", "boxShadow": "var(--shadow-sm)", "textDecoration": "none", "color": "var(--color-text)", "overflow": "hidden" }}>
@@ -544,7 +546,7 @@ export default function App() {
       
       <footer style={{ "position": "relative", "borderTop": "1px solid var(--color-divider)" }}>
         <div data-pad="" style={{ "maxWidth": "1180px", "margin": "0 auto", "padding": "26px 32px", "display": "flex", "flexWrap": "wrap", "alignItems": "center", "justifyContent": "space-between", "gap": "14px" }}>
-          <span style={{ "fontSize": "12.5px", "color": "var(--color-neutral-600)" }}>David Adeshina — Flutter / Dart</span>
+          <span style={{ "fontSize": "12.5px", "color": "var(--color-neutral-600)" }}>David Adeshina — Applied A.I. · Software Engineering</span>
           <a href="#top" style={{ "fontSize": "12.5px", "letterSpacing": ".08em", "textTransform": "uppercase", "textDecoration": "none", "color": "var(--color-neutral-500)", "display": "inline-flex", "alignItems": "center", "gap": "6px" }}>Back to top<i className="ph ph-arrow-up" style={{ "fontSize": "13px" }}></i></a>
         </div>
       </footer>

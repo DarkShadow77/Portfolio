@@ -3,6 +3,7 @@ import React, { useEffect, useRef, useState } from "react";
 // import.meta.env.BASE_URL already carries a trailing slash (e.g. "/Portfolio/"
 // on GitHub Pages), so plain "/David_…" root paths 404 once deployed under a sub-path.
 const RESUME_LIGHT = `${import.meta.env.BASE_URL}David_Adeshina_Flutter_Resume_Light.pdf`;
+const RESUME_AI = `${import.meta.env.BASE_URL}David_Adeshina_AI_Resume.pdf`;
 const RESUME_DARK = `${import.meta.env.BASE_URL}David_Adeshina_Flutter_Resume_Dark.pdf`;
 
 // Hover opens the menu on devices with a real pointer; everywhere else
@@ -64,7 +65,7 @@ export default function ResumeMenu({ className = "", style, label = "Résumé", 
           position: "absolute",
           top: "calc(100% + 6px)",
           [align]: 0,
-          minWidth: "180px",
+          minWidth: "220px",
           padding: "6px",
           borderRadius: "var(--radius-md)",
           background: "var(--color-surface)",
@@ -76,13 +77,17 @@ export default function ResumeMenu({ className = "", style, label = "Résumé", 
           zIndex: 20,
         }}
       >
+        <a role="menuitem" className="resume-menu-item" href={RESUME_AI} download onClick={select}>
+          <i className="ph ph-brain" style={{ fontSize: "16px", color: "var(--color-accent)" }}></i>
+          AI / ML résumé
+        </a>
         <a role="menuitem" className="resume-menu-item" href={RESUME_LIGHT} download onClick={select}>
           <i className="ph ph-sun" style={{ fontSize: "16px", color: "var(--color-accent)" }}></i>
-          Light version
+          Flutter résumé (light)
         </a>
         <a role="menuitem" className="resume-menu-item" href={RESUME_DARK} download onClick={select}>
           <i className="ph ph-moon" style={{ fontSize: "16px", color: "var(--color-accent)" }}></i>
-          Dark version
+          Flutter résumé (dark)
         </a>
       </div>
     </div>
